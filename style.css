@@ -1,0 +1,43 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    display: flex; /* Esto pone el historial al lado del tablero */
+    gap: 20px;
+    background: #2d2d2d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.board-column { text-align: center; }
+
+.history-column {
+    width: 200px;
+    background: #111;
+    padding: 10px;
+    border-radius: 5px;
+    height: 500px;
+    overflow-y: auto; /* Scroll si hay muchas jugadas */
+}
+
+#move-history {
+    font-family: monospace;
+    font-size: 14px;
+    text-align: left;
+    color: #f1c40f;
+}
+
+.status-box { margin: 10px 0; color: #2ecc71; font-weight: bold; }
+
+.controls { display: flex; gap: 10px; justify-content: center; }
+
+button { background: #e74c3c; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer; }
+select { padding: 10px; border-radius: 5px; }
